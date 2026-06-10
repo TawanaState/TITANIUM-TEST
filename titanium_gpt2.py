@@ -6,10 +6,8 @@ import flax.linen as nn
 from flax.core.frozen_dict import unfreeze, freeze
 import optax
 from typing import Any, Dict, Tuple
-from transformers.models.gpt2.modeling_flax_gpt2 import FlaxGPT2LMHeadModel
+from transformers import FlaxGPT2LMHeadModel, FlaxGPT2Module
 from transformers import AutoTokenizer
-from transformers.models.gpt2.modeling_flax_gpt2 import FlaxGPT2Module
-
 sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'project-titanium-poc'))
 from titanium.layers.ssc_router import SparseSelectiveCache
 from titanium.layers.mal_layer import DualMLP
